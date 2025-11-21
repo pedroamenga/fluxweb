@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FLUX - Techno Experience</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      @font-face {
+        font-family: "ELEVON ZEROG";
+        src: url("ELEVON ZEROG.otf") format("opentype"),
+          url("ELEVON ZEROG.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "ELEVON TWOG";
+        src: url("ELEVON TWOG.otf") format("opentype"),
+          url("ELEVON TWOG.ttf") format("truetype");
+        font-weight: normal;
+        font-style: normal;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <img src="FLUX logo.png" alt="FLUX" />
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Inicio</a></li>
+          <li><a href="#about" class="nav-link">Acerca</a></li>
+          <li><a href="#philosophy" class="nav-link">Filosofía</a></li>
+          <li><a href="#media" class="nav-link">Media</a></li>
+          <li><a href="#tickets" class="nav-link">Tickets</a></li>
+        </ul>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-background">
+        <div class="grid-overlay"></div>
+        <div class="particles" id="particles"></div>
+      </div>
+      <div class="hero-content">
+        <p class="hero-subtitle">BIENVENIDOS AL TRANCE CONCIENTE</p>
+        <div class="hero-info">
+          <div class="info-item">
+            <span class="info-label">FECHA</span>
+            <span class="info-value">15.11.2025</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">UBICACIÓN</span>
+            <span class="info-value">CLUB VITA</span>
+          </div>
+          <div class="info-item">
+            <span class="info-label">HORARIO</span>
+            <span class="info-value">23:00 - 04:45</span>
+          </div>
+        </div>
+        <a href="#tickets" class="cta-button">
+          <span>CONSEGUIR TICKETS</span>
+          <div class="button-glow"></div>
+        </a>
+      </div>
+      <div class="scroll-indicator">
+        <div class="mouse"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">ACERCA DE FLUX</h2>
+        </div>
+        <div class="about-content">
+          <div class="about-text">
+            <p class="lead-text">
+              FLUX es más que un evento, es una experiencia inmersiva que
+              fusiona la música techno de vanguardia con arte visual y
+              tecnología de punta.
+            </p>
+            <p>
+              Desde 2020, hemos estado redefiniendo la escena electrónica en Santiago,
+              creando espacios donde la música, la comunidad y la innovación
+              convergen para crear momentos inolvidables. Cada evento es una celebración
+              del sonido underground, donde los beats hipnóticos y las visuales
+              envolventes se combinan para transportarte a un estado de trance consciente.
+            </p>
+            <p>
+              Nuestra misión es construir una comunidad unida por la pasión del techno,
+              donde cada asistente se convierte en parte de algo más grande. En FLUX,
+              no solo escuchas música, la vives, la sientes y te conectas con una
+              energía colectiva que trasciende lo ordinario. Bienvenido a la nueva era
+              del techno en Chile.
+            </p>
+          </div>
+          <div class="about-image">
+            <img src="media/_DSC7578.jpg" alt="FLUX Event" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy Section -->
+    <section id="philosophy" class="philosophy">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">NUESTRA FILOSOFÍA</h2>
+        </div>
+        <div class="philosophy-grid">
+          <div class="philosophy-card">
+            <div class="card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                <path d="M2 17l10 5 10-5"></path>
+                <path d="M2 12l10 5 10-5"></path>
+              </svg>
+            </div>
+            <h3>UNIDAD</h3>
+            <p>
+              Creemos en el poder de la música para unir personas de todos los
+              orígenes. En FLUX, todos somos parte de la misma energía
+              colectiva.
+            </p>
+          </div>
+          <div class="philosophy-card">
+            <div class="card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <circle cx="12" cy="12" r="10"></circle>
+                <path d="M12 6v6l4 2"></path>
+              </svg>
+            </div>
+            <h3>INNOVACIÓN</h3>
+            <p>
+              Constantemente empujamos los límites de lo posible, integrando
+              tecnología de punta y diseño sonoro experimental.
+            </p>
+          </div>
+          <div class="philosophy-card">
+            <div class="card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+              </svg>
+            </div>
+            <h3>AUTENTICIDAD</h3>
+            <p>
+              Nos mantenemos fieles a las raíces del techno underground mientras
+              evolucionamos con los tiempos.
+            </p>
+          </div>
+          <div class="philosophy-card">
+            <div class="card-icon">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3>COMUNIDAD</h3>
+            <p>
+              Fomentamos un espacio seguro e inclusivo donde cada persona puede
+              expresarse libremente y ser parte de algo más grande.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Media Section -->
+    <section id="media" class="media">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">GALERÍA & MEDIA</h2>
+        </div>
+        <div class="media-tabs">
+          <button class="tab-button active" data-tab="photos">FOTOS</button>
+         <!--<button class="tab-button" data-tab="videos">VIDEOS</button> -->
+         <!--<button class="tab-button" data-tab="lineup">LINEUP</button>-->
+        </div>
+        <div class="media-content">
+          <!-- Photos Tab -->
+          <div class="tab-content active" id="photos">
+            <div class="gallery-grid">
+              <div class="gallery-item">
+                <img src="media/_DSC7578.jpg" alt="FLUX Event" class="gallery-image">
+              </div>
+              <div class="gallery-item">
+                <img src="media/_DSC7583.jpg" alt="FLUX Event" class="gallery-image">
+              </div>
+              <div class="gallery-item">
+                <img src="media/_DSC7825.jpg" alt="FLUX Event" class="gallery-image">
+              </div>
+              <div class="gallery-item">
+                <img src="media/_DSC7841.jpg" alt="FLUX Event" class="gallery-image">
+              </div>
+            </div>
+          </div>
+          <!-- Videos Tab -->
+          <div class="tab-content" id="videos">
+            <div class="video-grid">
+              <div class="video-item">
+                <div class="video-placeholder">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                  <span>FLUX 2024 Resumen</span>
+                </div>
+              </div>
+              <div class="video-item">
+                <div class="video-placeholder">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                  <span>Mejores Momentos DJ</span>
+                </div>
+              </div>
+              <div class="video-item">
+                <div class="video-placeholder">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                  </svg>
+                  <span>Detrás de Escena</span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- Lineup Tab -->
+          <div class="tab-content" id="lineup">
+            <div class="lineup-list">
+              <div class="lineup-item">
+                <div class="lineup-time">22:00</div>
+                <div class="lineup-artist">
+                  <h4>AMELIE LENS</h4>
+                  <p>Techno / Bélgica</p>
+                </div>
+                <div class="lineup-stage">Escenario Principal</div>
+              </div>
+              <div class="lineup-item">
+                <div class="lineup-time">00:00</div>
+                <div class="lineup-artist">
+                  <h4>CHARLOTTE DE WITTE</h4>
+                  <p>Dark Techno / Bélgica</p>
+                </div>
+                <div class="lineup-stage">Escenario Principal</div>
+              </div>
+              <div class="lineup-item">
+                <div class="lineup-time">02:00</div>
+                <div class="lineup-artist">
+                  <h4>ADAM BEYER</h4>
+                  <p>Techno / Suecia</p>
+                </div>
+                <div class="lineup-stage">Escenario Principal</div>
+              </div>
+              <div class="lineup-item">
+                <div class="lineup-time">04:00</div>
+                <div class="lineup-artist">
+                  <h4>NINA KRAVIZ</h4>
+                  <p>Techno / Rusia</p>
+                </div>
+                <div class="lineup-stage">Escenario Principal</div>
+              </div>
+              <div class="lineup-item">
+                <div class="lineup-time">06:00</div>
+                <div class="lineup-artist">
+                  <h4>BEN KLOCK</h4>
+                  <p>Techno / Alemania</p>
+                </div>
+                <div class="lineup-stage">Escenario Principal</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tickets Section -->
+    <section id="tickets" class="tickets">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">TICKETS</h2>
+        </div>
+        <div class="tickets-grid">
+          <div class="ticket-card">
+            <div class="ticket-header">
+              <h3>EARLY BIRD</h3>
+            </div>
+            <div class="ticket-price">
+              <span class="currency">$</span>
+              <span class="amount">8.000</span>
+            </div>
+            <button class="ticket-button" disabled>AGOTADO</button>
+          </div>
+          <div class="ticket-card featured">
+            <div class="ticket-header">
+              <h3>PREVENTA</h3>
+            </div>
+            <div class="ticket-price">
+              <span class="currency">$</span>
+              <span class="amount">10.000</span>
+            </div>
+            <button class="ticket-button">COMPRAR AHORA</button>
+          </div>
+          <div class="ticket-card">
+            <div class="ticket-header">
+              <h3>GENERAL</h3>
+            </div>
+            <div class="ticket-price">
+              <span class="currency">$</span>
+              <span class="amount">12.000</span>
+            </div>
+            <button class="ticket-button">COMPRAR AHORA</button>
+          </div>
+        </div>
+        <div class="ticket-info">
+          <p>
+            <strong>Importante:</strong> Los tickets son limitados. Una vez
+            agotados, no habrá venta en puerta. Todos los tickets son nominales
+            y no reembolsables.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>FLUX</h3>
+            <p>Redefiniendo la experiencia techno desde 2025.</p>
+            <div class="social-links">
+              <a href="https://www.instagram.com/flux.techno/" target="_blank" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </a>
+              <a href="https://www.facebook.com/profile.php?id=61577640794639&sk=about" target="_blank" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+              <a href="#" target="_blank" class="social-link">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1.04-.1z"
+                  />
+                </svg>
+              </a>              
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Enlaces Rápidos</h4>
+            <ul>
+              <li><a href="#about">Acerca</a></li>
+              <li><a href="#philosophy">Filosofía</a></li>
+              <li><a href="#media">Media</a></li>
+              <li><a href="#tickets">Tickets</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Contacto</h4>
+            <ul>
+              <li>contacto.fluxtechno@gmail.com</li>
+              <li>Santiago, Chile</li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Newsletter</h4>
+            <p>Mantente actualizado con nuestros próximos eventos.</p>
+            <form class="newsletter-form">
+              <input type="email" placeholder="Tu email" required />
+              <button type="submit">→</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; FLUX 2025. Todos los derechos reservados.</p>
+          <div class="footer-links">
+            <a href="#">Política de Privacidad</a>
+            <a href="#">Términos de Servicio</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
